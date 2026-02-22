@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# MacOS
+.DS_Store
+
+# Data (optional, uncomment if you want to ignore data folder contents)
+# data/*
